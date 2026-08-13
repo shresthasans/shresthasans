@@ -10,16 +10,6 @@ I combine product design with enough technical understanding to prototype ideas,
 
 ---
 
-## About Me
-
-I've spent 15+ years designing digital products used by millions — from a government platform serving **4 million Singapore citizens** to a Microsoft 365-integrated SaaS tool used by **100,000+ professionals across 2,500+ companies** worldwide.
-
-I joined [Decisions](https://decisions.com) as one of its earliest employees and helped scale the product from under 50 customers to 2,500+, building the design process, design system, and UX function largely from scratch.
-
-I bring both the strategic thinking of a product manager and the craft of a senior designer to every role.
-
----
-
 ## What I Do
 
 ```
