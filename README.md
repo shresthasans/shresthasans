@@ -1,8 +1,12 @@
 # Hi, I'm Sanjay Shrestha 👋
 
-**Senior Product Designer** · Design Systems · AI-Powered UX · B2B SaaS · CUA™ Certified
+I’m a CUA™-certified Senior Product Designer based in Kathmandu, Nepal, with 15+ years of experience designing enterprise SaaS platforms, AI-powered products, accessible design systems, and government services used by millions.
 
-Based in Kathmandu, Nepal 🇳🇵 · Open to global remote opportunities
+I combine product design with enough technical understanding to prototype ideas, collaborate closely with engineers, and help turn complex workflows into scalable product experiences.
+
+**Focus:** Product Design · AI UX · Enterprise SaaS · Design Systems · Accessibility
+
+[Portfolio](https://sanjayshrestha.com) · [LinkedIn](https://www.linkedin.com/in/shresthasans)
 
 ---
 
